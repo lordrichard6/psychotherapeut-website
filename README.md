@@ -1,36 +1,96 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Praxis für Psychotherapie - Website
 
-## Getting Started
+Eine moderne, professionelle Website für eine psychotherapeutische Praxis, entwickelt mit Next.js, TypeScript, Tailwind CSS und shadcn/ui.
 
-First, run the development server:
+## Features
+
+- 🎨 Modernes, responsives Design
+- 🌙 Dark Mode Unterstützung
+- 📱 Mobile-first Ansatz
+- ⚡ Optimiert für Performance
+- ♿ Barrierefreie Navigation
+- 🇩🇪 Vollständig auf Deutsch
+
+## Technologie-Stack
+
+- **Next.js 16** - React Framework
+- **TypeScript** - Typsichere Entwicklung
+- **Tailwind CSS v4** - Utility-first CSS Framework
+- **shadcn/ui** - Hochwertige UI-Komponenten
+- **Radix UI** - Unstyled, zugängliche Komponenten
+- **Lucide React** - Moderne Icons
+
+## Entwicklung
+
+### Voraussetzungen
+
+- Node.js 18+ 
+- npm, yarn, pnpm oder bun
+
+### Installation
+
+```bash
+npm install
+```
+
+### Entwicklungsserver starten
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Öffnen Sie [http://localhost:3000](http://localhost:3000) in Ihrem Browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build für Produktion
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## Projektstruktur
 
-To learn more about Next.js, take a look at the following resources:
+```
+├── src/
+│   ├── app/              # Next.js App Router
+│   │   ├── layout.tsx    # Root Layout
+│   │   ├── page.tsx      # Homepage
+│   │   └── globals.css   # Globale Styles
+│   ├── components/       # React Komponenten
+│   │   ├── ui/          # shadcn/ui Komponenten
+│   │   ├── header.tsx   # Navigation
+│   │   ├── hero.tsx     # Hero Section
+│   │   ├── about.tsx    # Über mich
+│   │   ├── services.tsx # Therapieangebot
+│   │   ├── contact.tsx  # Kontakt
+│   │   └── footer.tsx   # Footer
+│   └── lib/            # Utilities
+└── public/             # Statische Assets
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Anpassungen
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Inhalte anpassen
 
-## Deploy on Vercel
+Die Inhalte können in den jeweiligen Komponenten-Dateien angepasst werden:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- `src/components/hero.tsx` - Hero-Bereich
+- `src/components/about.tsx` - Über mich Sektion
+- `src/components/services.tsx` - Therapieangebot
+- `src/components/contact.tsx` - Kontaktinformationen
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Styling anpassen
+
+Die Farben und das Theme können in `src/app/globals.css` angepasst werden.
+
+## Deployment
+
+Die einfachste Möglichkeit zur Bereitstellung ist [Vercel](https://vercel.com):
+
+1. Push Sie den Code zu GitHub
+2. Importieren Sie das Projekt in Vercel
+3. Vercel erkennt automatisch Next.js und konfiguriert alles
+
+## Lizenz
+
+Privat - Alle Rechte vorbehalten
